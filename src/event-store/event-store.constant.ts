@@ -1,0 +1,1 @@
+export const EVENT_STORE_CONFIG = 'EVENT_STORE_CONFIG';
